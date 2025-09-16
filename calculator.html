@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 17 Basic of JS</title>
+</head>
+<body>
+    <script>
+        //STRING METHOD
+            let name= ("Rohaan Khan");
+            console.log(name);
+            console.log(name.length);
+            console.log(name.toUpperCase());
+            console.log(name .toLowerCase());
+            let id=name.toUpperCase();
+            console.log(id);
+            console.log(id.includes("ROHAAN"));
+            console.log(id.charAt("5"));
+        
+        //CONDITIONS
+            // let num=10;
+            // if(num%2==0){
+            // console.log("Number is Even");
+            // } else{
+            //     console.log("Number is odd");
+            // }
+        
+        //PASSWORD CHECK
+            // let KEY=1505;
+            // let up=parseInt(prompt("Enter Your Password"));
+            // if(KEY==up){
+            //     console.log("Password Matched");
+            // } else{
+            //     console.log("Password MisMatched");
+            // }
+
+        //AGE ELIGIBLITY
+            // let age=18;
+            // let up=parseInt(prompt("Ente Your Age"));
+            // if(age<=up){
+            //     console.log("Eligible For Vote");
+            // } else{
+            //     console.log("Not Eligible For Vote");
+            // }
+         
+        //SWITCH CASE
+        //CALCULATOR
+            let   Number1=parseInt(prompt("Enter Your 1st Value"));
+            let   Number2=parseInt(prompt("Enter Your 2nd Value"));
+            let op=prompt("Enter Operators(+  -  *  / )");
+            switch(op){
+                case"+":
+                alert("Result="+(Number1+Number2))
+                break;
+
+                case"-":
+                alert("Result="+(Number1-Number2))
+                break;
+
+                case"*":
+                alert("Result="+(Number1*Number2))
+                break;
+
+                case"/":
+                alert("Result="+(Number1/Number2))
+                break;
+
+                default:
+                alert("Invalid Input")
+                break;
+           }
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
